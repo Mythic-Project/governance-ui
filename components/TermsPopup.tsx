@@ -4,6 +4,8 @@ import { useEffect, useState } from 'react'
 import { useRouter } from 'next/router'
 
 const V2_PROMO_DISMISSED_KEY = 'v2-promo-dismissed'
+const TERMS_URL = 'https://realms.today/terms-of-service'
+const PRIVACY_URL = 'https://realms.today/privacy-policy'
 
 const TermsPopupModal = () => {
   const [openModal, setOpenModal] = useState(true)
@@ -100,10 +102,28 @@ const TermsPopupModal = () => {
             <p className="text-sm text-fgd-3 text-justify">
               The operating entity of this site and owner of the related
               intellectual property has changed. The new operator is Realms Today
-              Ltd. (the New Operator). We have accordingly amended the Terms and
-              the Private Policy governing the relationship between our users and
-              the New Operator. By clicking &quot;accept&quot;, you represent and warrant
-              that you agree to the revised Terms and Private Policy.
+              Ltd. (the New Operator). We have accordingly amended the{' '}
+              <a
+                href={TERMS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-fgd-1 underline hover:text-primary-light"
+              >
+                Terms of Service
+              </a>{' '}
+              and the{' '}
+              <a
+                href={PRIVACY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-fgd-1 underline hover:text-primary-light"
+              >
+                Privacy Policy
+              </a>{' '}
+              governing the relationship between our users and the New
+              Operator. By clicking &quot;accept&quot;, you represent and
+              warrant that you agree to the revised Terms of Service and
+              Privacy Policy.
             </p>
           </div>
 
