@@ -44,7 +44,7 @@ export function GlobalFooter(props: Props) {
       >
         <div>© 2025 Realms Today Ltd</div>
         <div className="hidden sm:block mx-2">|</div>
-        <a href="https://realms.today/terms" target="_blank" rel="noreferrer">
+        <a href="https://realms.today/terms-of-service" target="_blank" rel="noreferrer">
           Terms
         </a>
         <div className="hidden sm:block mx-2">|</div>
